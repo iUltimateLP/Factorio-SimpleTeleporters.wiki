@@ -5,7 +5,7 @@ SimpleTeleporters is a mod which allows you to teleport inside the cool factorin
 ***
 
 Index of this wiki:
-+ [What does this mod add?]
++ [What does this mod add?](https://github.com/iUltimateLP/Factorio-SimpleTeleporters/wiki/What-does-this-mod-add%3F)
 + [Crafting]
 + [Tiers - Differences]
 + [The mechanic behind it]
