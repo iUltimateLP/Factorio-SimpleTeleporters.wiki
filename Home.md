@@ -8,7 +8,7 @@ Index of this wiki:
 + [What does this mod add?](https://github.com/iUltimateLP/Factorio-SimpleTeleporters/wiki/What-does-this-mod-add%3F)
 + [Crafting](https://github.com/iUltimateLP/Factorio-SimpleTeleporters/wiki/Crafting)
 + [Tiers - Differences](https://github.com/iUltimateLP/Factorio-SimpleTeleporters/wiki/Tiers---Differences)
-+ [The mechanic behind it]
++ [The mechanic behind it](https://github.com/iUltimateLP/Factorio-SimpleTeleporters/wiki/The-mechanic-behind-it)
 + [Roadmap]
 
 ***
