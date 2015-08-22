@@ -1,5 +1,7 @@
 This page shows the basic crafting recipes. You can sure see them ingame too :joy:
 
+___
+
 **Teleporter Prototype**
 + 100 Steel Plate
 + 100 Copper Plate
