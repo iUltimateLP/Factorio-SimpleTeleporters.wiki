@@ -11,6 +11,7 @@ This mod adds Entities, Items and Fluids.
 + Telelinker
 + Distance Measurement Tool
 + Teleportation Core
++ Teleportation Analyzer
 
 **Fluids**
 + Liquid Alien Artifacts
