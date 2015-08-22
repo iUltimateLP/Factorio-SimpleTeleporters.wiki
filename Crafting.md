@@ -7,7 +7,7 @@
 **Teleporter Core**
 + 10 Liquid Alien Artifacts (you gather them through burning Alien Artifacts in a Chemical Plant)
 
-**Distance Measurement Tool*
+**Distance Measurement Tool**
 + 8 Iron Plate
 + 1 Iron Gear Wheel
 
